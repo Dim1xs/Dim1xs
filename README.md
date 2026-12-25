@@ -73,7 +73,7 @@
         <strong>Fork of CherryPick Icons</strong>
       </a>
       <br>
-      <span style="font-size: 12px; color: #586069;">Fork that adding a compatibility with tablet system launchers on OxygenOS/ColorOS.</span>
+      <span style="font-size: 12px; color: #586069;">Fork that adds a compatibility with tablet system launchers on OxygenOS/ColorOS.</span>
       <br><br>
       <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="java">
     </td>
