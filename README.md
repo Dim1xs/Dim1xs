@@ -50,7 +50,7 @@
 
 <table>
   <tr>
-    <td width="50%">
+    <td width="33%">
       <a href="https://github.com/Dim1xs/immo.yamada">
         <strong>Fork of Yamada</strong>
       </a>
@@ -59,12 +59,21 @@
       <br><br>
       <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="java">
     </td>
-    <td width="50%">
+    <td width="33%">
       <a href="https://github.com/Dim1xs/yamada-sample-widget">
         <strong>Sample Widget for Yamada</strong>
       </a>
       <br>
       <span style="font-size: 12px; color: #586069;">Sample application that exposes external lock-screen widgets implementation for my fork of Yamada.</span>
+      <br><br>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="java">
+    </td>
+    <td width="33%">
+      <a href="https://github.com/Dim1xs/CherryPick-Icons">
+        <strong>Fork of CherryPick Icons</strong>
+      </a>
+      <br>
+      <span style="font-size: 12px; color: #586069;">Fork that adding a compatibility with tablet system launchers on OxygenOS/ColorOS.</span>
       <br><br>
       <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="java">
     </td>
